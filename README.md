@@ -56,4 +56,4 @@ npm run preview
 
 ## Live Demo (stretch goal)
 
-[Vercel URL to be added]
+[https://rantechsolutions.vercel.app/](https://rantechsolutions.vercel.app/)
